@@ -52,7 +52,7 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-  - host: "app2.daws90s.shop"
+  - host: "app2.daws90s.uk"
     http:
       paths:
       - pathType: Prefix
