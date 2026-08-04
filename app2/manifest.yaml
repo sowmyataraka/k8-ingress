@@ -41,11 +41,11 @@ spec:
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: app-2
+  name: app-1
   annotations:
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]'
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:160885265516:certificate/72f4e658-7fb6-4d67-ada0-3c9da6a6831e
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:841747068918:certificate/d1cf127a-4b1e-4c7d-8f80-24ff9742928e
     alb.ingress.kubernetes.io/target-type: ip
     alb.ingress.kubernetes.io/tags: Environment=dev,Team=test
     alb.ingress.kubernetes.io/group.name: roboshop
@@ -62,3 +62,4 @@ spec:
             name: app-2
             port:
               number: 80
+
