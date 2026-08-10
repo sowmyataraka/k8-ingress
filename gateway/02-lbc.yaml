@@ -9,5 +9,5 @@ spec:
   listenerConfigurations:
   - protocolPort: HTTPS:443
     certificates:
-    - arn:aws:acm:us-east-1:841747068918:certificate/7834bb1a-171a-45ca-970c-b4643eb3326f
+    arn:aws:acm:us-east-1:841747068918:certificate/304f51a3-ab5e-48fe-969b-ecbb1a0e2430`
 # We are going to use ALB, Listener
